@@ -1,0 +1,1 @@
+{ "name": "brothers-event", "private": true, "engines": { "node": "22.x" }, "dependencies": { "mongodb": "^6.10.0" } }

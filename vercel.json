@@ -1,1 +1,5 @@
-{ "cleanUrls": true }
+{ "rewrites": [
+  { "source": "/", "destination": "/api?r=home" },
+  { "source": "/ticket", "destination": "/api?r=ticket" },
+  { "source": "/admin", "destination": "/api?r=admin" }
+] }
