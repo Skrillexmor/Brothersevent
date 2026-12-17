@@ -1,7 +1,7 @@
 BROTHERS EVENT - Vercel + MongoDB (step by step)
 
 1. ZIP extract karo.
-2. github.com par naya PRIVATE repository banao. Saari files upload karo ("api" folder bhi, andar index.js).
+2. github.com par naya PRIVATE repository banao. Saari files upload karo (index.js bahar hi rahega; purana index.html delete karo).
 3. vercel.com > Add New > Project > woh repository Import > Framework "Other" > Deploy.
    (Pehli baar site error degi, kyunki database abhi juda nahi hai.)
 4. Vercel project > Storage (ya Marketplace) > MongoDB Atlas > Create > free plan >
@@ -17,5 +17,5 @@ BROTHERS EVENT - Vercel + MongoDB (step by step)
 
 NOTE:
 - Paid tickets bechne wali site ke liye Vercel ka Pro plan chahiye (free Hobby sirf non-commercial).
-- UPI ID code me likhi hai (api/index.js). QR badlo to UPI ID bhi badlo.
+- UPI ID code me likhi hai (index.js). QR badlo to UPI ID bhi badlo.
 - MONGODB_URI aur ADMIN_PASS kabhi GitHub par mat dalo.

@@ -1,5 +1,15 @@
-{ "rewrites": [
-  { "source": "/", "destination": "/api?r=home" },
-  { "source": "/ticket", "destination": "/api?r=ticket" },
-  { "source": "/admin", "destination": "/api?r=admin" }
-] }
+{
+  "version": 2,
+  "builds": [
+    { "src": "index.js", "use": "@vercel/node" },
+    { "src": "*.webp", "use": "@vercel/static" },
+    { "src": "style.css", "use": "@vercel/static" },
+    { "src": "main.js", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "^/$", "dest": "/index.js?r=home" },
+    { "src": "^/ticket$", "dest": "/index.js?r=ticket" },
+    { "src": "^/admin$", "dest": "/index.js?r=admin" },
+    { "handle": "filesystem" }
+  ]
+}
